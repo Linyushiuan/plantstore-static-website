@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>     
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <form name="contact" method="POST" netlify>
+        <header>
+            <h1><a href="index.html">Plant Pet</a></h1>
+    
+            <div id="mobi-menu">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="work.html">work</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div>
+    
+            </div>
+            <div>
+                 <!-- forms -->
+                 <form method="GET" action="receive.html">
+                    <!-- <input type="subimt" value="subimt"> -->
+                     <input type="text" mame="firstname" id="firstname" placeholder="Find your pet">
+                    <button type="submit">surch</button>
+                 </form>
+            </div>
+        </header>
+        <main>
+            <h2>Contact Us</h2>
+            <div id="format">
+                <h2>Register to Find a Pet</h2>
+                <form method="GET" action="receive.html">
+                    <p>
+                        <label for="name">Full name:</label>
+                        <input type="text" name="fullname" id="fullname">
+                    </p>
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="text" id="email" pattern="^[a-zA-Z0-9]+@[a-z]+\.(com)$">
+                    </p>
+                    <p>
+                        <label for="phon">Phon number:</label>
+                        <input type="text" id="phon" pattern="^[^0\d]{3}\-\d{3}\-\d{4}$">
+                    </p>
+                    <p>
+                        <label for="date">Date:</label>
+                        <input type="date" id="start" name="date picker" value="2024-11-26" min="2024-11-26" max="2024-12-31">
+                    </p>
+                    <p>
+                        <label for="time">Abailable time:</label>
+                        <select name="time">
+                            <option value="morning">Morning 9:00-11:50</option>
+                            <option value="after noom">After noom 13:00-16:50</option>
+                            <option value="evening">Evening 18:00-21:50</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="time">Consultation Length (hours):</label>
+                        <input type="number" id="consultation Length" name="consultation Length" min="1" max="4">
+                    </p>
+                    <button type="submit">submit</button>
+                </form>
+            </div>
+        </main>
+        
+    </body>
+    </form> 
+    <!-- -->
+    
+</html>
