@@ -1,0 +1,134 @@
+@import'./styles/color.css';
+
+html{
+    height: 100%;
+}
+body{
+    min-height: 100%;
+    margin: 0; /*why ?make more spacs?? html defoe alwasy have margin?*/
+}
+
+header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center; /*why*/
+    padding: 0 10px; /*what why*/
+
+    ul{
+        list-style: none;
+        gap: 20px;
+        display: flex;
+    }
+
+    a{
+        text-decoration: none;
+        padding-bottom: 3px;
+
+        /*  CSS transitions
+            transition: <prooerty> <duration> <fuction>
+        */
+
+        border-bottom: 2px solid transparent; /*why??*/
+        transition: border-bottom 250ms ease;
+    }
+    a:hover{
+        border-bottom: 2px solid black;
+    }
+    #desk-menu{
+        display: none;
+    }
+}
+    
+/* #mobi-menu nav{
+     
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-color: #aacae3;
+    text-align: center;
+    transform: translateX(-100%);
+    transition: transform .25s ease;
+    position: relative;
+    z-index: 999;
+} */
+
+#format{
+    position: absolute;
+    left:  calc(35% - 100px);
+    top:  calc(50% - 100px);
+    border-style: solid;
+    text-align: center;
+    h2{
+        text-align: left;
+    }
+    
+}
+
+
+/* :root = html */
+:root{
+    --primary-color: #4690C7;
+    --dimension: 100px;
+    
+}
+ 
+h2{
+    position: relative;
+    left: 40px;
+}
+
+
+#section1{
+    display: flex;
+    margin: 50px;
+    gap: 25px;
+}
+
+section{
+    margin: 40px;
+    
+}
+
+#plantsize{
+     display: flex;
+    gap:15%;
+}
+
+section a{
+    text-decoration: none;
+    padding: 45px 30px;
+}
+#splant:hover{
+    background-color: rgba(248, 218, 182, 0.75);
+}
+#mplant:hover{
+    background-color: rgba(131, 178, 162, 0.705);
+
+}
+#lplant:hover{
+    background-color:  rgba(215, 215, 183, 0.808);
+
+}
+
+img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin: 10px;
+}
+
+#space{
+    
+    
+}
+
+
+/*Desktop*/
+
+@media screen and (width > 1000px){
+    header #menu{
+            /*why write "ul, #menu"*/display: none;
+        }
+    }
